@@ -39,5 +39,6 @@ docker:
 ```
 
 Save the file and wait a few moments, your node should appear as online.
+![1](https://user-images.githubusercontent.com/69549678/155654644-7ca91e34-2f8d-499a-9e75-564074f68c36.png)
 
 
